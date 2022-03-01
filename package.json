@@ -17,6 +17,7 @@
   },
   "homepage": "https://github.com/OpenChemistry/distiller#readme",
   "devDependencies": {
-    "husky": "^7.0.4"
+    "husky": "^7.0.4",
+    "node-fetch": "^3.3.2"
   }
 }
